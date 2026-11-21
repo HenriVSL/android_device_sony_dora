@@ -36,3 +36,6 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 22187851776
 
 # Inherit from the proprietary version
 -include vendor/sony/dora/BoardConfigVendor.mk
+
+# Sony Xperia X Performance: legacy A-only partition layout.
+AB_OTA_UPDATER := false

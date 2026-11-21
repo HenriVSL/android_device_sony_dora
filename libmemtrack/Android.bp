@@ -1,0 +1,21 @@
+// Sony dora / MSM8996 legacy GPU memory tracker.
+// Sources from AOSP hardware/qcom/display.
+
+cc_library_shared {
+    name: "memtrack.msm8996",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "both",
+    srcs: [
+        "memtrack_msm.c",
+        "kgsl.c",
+    ],
+    header_libs: [
+        "libhardware_headers",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wconversion",
+        "-Wno-sign-conversion",
+    ],
+}
