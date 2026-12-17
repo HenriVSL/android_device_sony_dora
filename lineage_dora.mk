@@ -25,9 +25,6 @@ $(call inherit-product, device/sony/dora/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# Google apps (MindTheGapps, vendor/gapps from the local manifest)
-$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
-
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_dora
 PRODUCT_DEVICE := dora
